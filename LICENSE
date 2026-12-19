@@ -1,0 +1,60 @@
+LENSCRAFT FREE SOURCE-AVAILABLE LICENSE 1.0
+
+Copyright (c) Antony Vasanth and Muthu Selvan. All rights reserved in their
+original contributions. This license has not been legally reviewed.
+
+1. Scope
+"Package" means lenscraft's original code, documentation and modifications
+owned by the copyright owners above. Third-party material is excluded from
+these restrictions and remains under its own license. In particular, Charles
+Yin's Liquid Glass Studio shader and covered portions remain MIT-licensed.
+See THIRD_PARTY_NOTICES.md and licenses/LIQUID_GLASS_LICENSE.
+
+2. Free application use
+Permission is granted, without charge, to install and inspect the Package;
+use it for personal and commercial application development; modify it for
+your own application's requirements; and distribute or sell finished
+applications that incorporate it. This includes compiled application assets
+and code necessarily delivered for a web application. Recipients do not gain
+permission to extract and redistribute the Package as a standalone library.
+
+3. Private collaboration
+You may share the Package and your application-specific modifications with
+employees, contractors and private collaborators as necessary to develop,
+test and maintain your applications. Those recipients must preserve these
+terms and notices and must not publicly redistribute the Package source.
+
+4. Restricted redistribution
+Without prior written permission from the copyright owners, you may not:
+(a) sell, rent, sublicense or otherwise commercially redistribute the
+    standalone Package;
+(b) publicly redistribute its original or modified source code, except for
+    code necessarily delivered as part of a finished application under §2;
+(c) republish it on another package registry or as a competing component
+    library containing substantial portions of the Package; or
+(d) remove or misrepresent copyright or license notices.
+These restrictions do not override the rights granted by third-party licenses.
+
+5. Authorized registry distribution
+The copyright owners may publish approved versions on pub.dev. The pub.dev
+operator and infrastructure necessary to distribute and cache that authorized
+publication may host and deliver those versions to users. This does not grant
+other parties permission to republish the Package on other registries.
+
+6. Notices and permission
+Retain this license and third-party notices with distributions where required.
+Other redistribution requires prior written permission from the copyright
+owners. Permission requests may be opened through https://github.com/V-DevX/lenscraft_docs/issues.
+
+7. No warranty
+THE PACKAGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COPYRIGHT OWNERS
+ARE NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM USE
+OF THE PACKAGE.
+
+8. Approval status
+Antony Vasanth and Muthu Selvan approved these source-available license terms
+for lenscraft 0.1.0 through the package owner in the preparation session.
+This is not an OSI-approved open-source license. Publication still requires
+separate explicit authorization by the owners.

@@ -1,0 +1,10 @@
+# lenscraft 0.1.0
+
+Flutter liquid glass SDK. Public import: package:lenscraft/lenscraft.dart.
+Read skills/lenscraft/SKILL.md for integration decisions, doc/usage.md for
+stage/bud examples, doc/CONTROLS.md for ranges and doc/VERIFICATION.md for
+actual platform evidence. Generated API reference: run dart doc locally.
+The license is owner-approved and source-available; third-party
+MIT material retains its original permissions. Do not describe it as OSI open source.
+
+For reduced motion and keyboard semantics, see doc/ACCESSIBILITY.md in the package.
